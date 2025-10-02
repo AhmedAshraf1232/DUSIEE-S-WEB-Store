@@ -1,0 +1,119 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+nav { 
+    background-color: #d04f6e; 
+    display: flex;
+    align-items: center;
+    height: 115px;
+}
+li a{
+    color: black;
+    text-decoration: none;
+}
+li a:hover{ 
+    color:aliceblue;
+    text-decoration: none;
+}
+.container{ 
+    padding-left: 15px;
+    padding-right: 15px;
+    display:flex;
+    justify-content: space-between;   
+}
+.logo img{ 
+    width: 100px;
+    height: 100px;
+    border-radius:50%;
+}
+.navbar{ 
+    margin-right: 280px;
+}
+@media (max-width:1000px){ 
+    .navbar{ 
+        margin-right: 0px;
+    }   
+}
+.navbar ul li{ 
+    list-style:  none;
+    display: inline-block;
+    margin-right: 20px;
+    font-size: 20px;
+    font-weight: bold;
+}
+.containerS{ 
+    width: 100%;
+    padding: 0 20px;
+
+}
+.containerS .parent{ 
+    margin-top: 30px;
+    line-height: 35px;
+    text-align: center;
+    display: grid; 
+    grid-template-columns: repeat(2,1fr);
+    grid-template-rows: 1fr;
+    justify-items: center;
+    gap: 30px;
+}
+@media(max-width:780px){
+    .containerS .parent{
+        grid-template-columns: 1fr;
+    }
+}
+.text{ 
+    margin-top: 50px;
+    /* margin-left: 75px; */
+    width: 400px;
+    position: relative;
+}
+.text::before{ 
+    content: "";
+    width: 200px;
+    height: 3px;
+    background-color: #d04f6e;
+    position: absolute;
+    left: 25%;
+    top: 75px;
+}
+.text h5{ 
+    margin-bottom: 50px;
+}
+#image img{ 
+    width: 95%;
+    height: 100%;
+    border-radius: 20px;
+}
+footer{ 
+    position: relative;
+}
+hr{ 
+    display: none;
+}
+footer::before{ 
+    content: "";
+    position: absolute;
+    z-index: -1;
+    border-radius: 50%;
+    opacity: 0.5;
+    width: 500px;
+    height: 520px;
+    background-color: #d04f6e;
+    top: -351px;
+    left: -225px;
+}
+footer::after{
+    content: "";
+    position: absolute;
+    z-index: -1;
+    border-radius: 50%;
+    opacity: 1.5;
+    width: 325px;
+    height: 300px;
+    background-color: #d04f6e;
+    top: -132px;
+    left: 9px;
+}
